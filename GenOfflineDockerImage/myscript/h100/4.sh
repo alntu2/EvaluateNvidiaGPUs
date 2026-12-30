@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # === 設定參數 ===
-API_URL="http://10.0.2.106:11434/api/generate"
+API_URL="http://${SERVER_IP:-localhost}:11434/api/generate"
 MODEL="llama3.3:latest"
 PROMPT="introduce China history in 1000 words"
 STREAM=false
